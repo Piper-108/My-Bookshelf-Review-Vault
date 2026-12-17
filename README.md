@@ -70,13 +70,6 @@
 
 ---
 
-## 👥 Team (Group 5)
-
-- **Yen-Cheng Lin (林晏丞)** — `414040193`
-- **Wei Qiu (邱葳)** — `414040492`
-
----
-
 <p align="center">
   <i>⭐ If you like this vault, feel free to explore the live site and share your favorite books & movies!</i>
 </p>
